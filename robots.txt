@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yigitcangirgin.github.io/sitemap.xml
