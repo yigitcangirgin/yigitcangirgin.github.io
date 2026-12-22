@@ -21,7 +21,7 @@ window.I18N_TR = {
   sfSub: 'Küçük işletmeler için satın alma, stok ve fatura API’si',
   sf1: 'Beş adet kalmış bir ürüne aynı anda yirmi istek geliyor. Tam beşi başarılı olmalı ve stok hiçbir zaman sıfırın altına düşmemeli.',
   sf2: 'Tek bir koşullu UPDATE, kontrolü ve yazmayı birlikte yapıyor; CHECK kısıtı da son güvence. 138 xUnit testi CI’da gerçek bir SQL Server üzerinde çalışıyor.',
-  raceSeg: 'Stok kontrolü', raceGuard: 'Korumayla', raceNaive: 'Koruma olmadan', raceRun: 'Tekrar çalıştır',
+  raceSeg: 'Stok kontrolü', raceGuard: 'Korumalı', raceNaive: 'Korumasız', raceRun: 'Tekrar çalıştır',
   raceQueue: '20 paralel istek', raceStock: 'Stoktaki adet', raceSql: 'Stok değişikliğinde kullanılan SQL',
   raceNote: 'Parallel_removals_never_go_negative entegrasyon testinin canlandırmasıdır, canlı bir çağrı değildir.',
   raceRunning: 'İstekler satır kilidinde sıraya giriyor…',

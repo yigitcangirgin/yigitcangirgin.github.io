@@ -187,6 +187,14 @@ WHERE ProductId = @id</code></pre>
 
         <div class="pair">
         <article class="case case-kargo" id="kargotakip" aria-labelledby="p-kargo">
+          <div class="case-copy">
+            <h3 id="p-kargo">KargoTakip</h3>
+            <p class="case-sub" data-i18n="ktSub">Cargo tracking API with a public tracking page</p>
+            <p data-i18n="kt1">A delivered parcel cannot go back on the road. Shipment status is a state machine: invalid moves are refused with 409, and every valid one is written with its history row in the same transaction.</p>
+            <p data-i18n="kt2">It is a rewrite of the app I built during my 2022 internship.</p>
+            <ul class="tech"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker Compose</li></ul>
+            <p class="case-links"><a class="link" href="https://github.com/yigitcangirgin/kargo-takip-lite" target="_blank" rel="noopener"><span data-i18n="viewCode">View the code</span><span class="visually-hidden"> (KargoTakip)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+          </div>
           <div class="exhibit machine" id="machine">
             <div class="exhibit-bar">
               <p class="exhibit-title" data-i18n="smTitle">Choose the next status</p>
@@ -196,17 +204,18 @@ WHERE ProductId = @id</code></pre>
             <p class="exhibit-status machine-status" role="status"></p>
             <ol class="machine-log" aria-label="Shipment history" data-i18n-attr="aria-label:smLog"></ol>
           </div>
-          <div class="case-copy">
-            <h3 id="p-kargo">KargoTakip</h3>
-            <p class="case-sub" data-i18n="ktSub">Cargo tracking API with a public tracking page</p>
-            <p data-i18n="kt1">A delivered parcel cannot go back on the road. Shipment status is a state machine: invalid moves are refused with 409, and every valid one is written with its history row in the same transaction.</p>
-            <p data-i18n="kt2">It is a rewrite of the app I built during my 2022 internship.</p>
-            <ul class="tech"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker Compose</li></ul>
-            <p class="case-links"><a class="link" href="https://github.com/yigitcangirgin/kargo-takip-lite" target="_blank" rel="noopener"><span data-i18n="viewCode">View the code</span><span class="visually-hidden"> (KargoTakip)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></p>
-          </div>
         </article>
 
         <article class="case case-derma" id="dermagan" aria-labelledby="p-derma">
+          <div class="case-copy">
+            <h3 id="p-derma">DermaGAN</h3>
+            <p class="case-sub" data-i18n="dgSub">Skin lesion classification, my B.Sc. thesis (2024), rebuilt in 2026</p>
+            <p data-i18n="dg1">The dataset has several photos of the same lesion. Split by photo, near-identical images land in both training and test, and the scores look better than they are.</p>
+            <p data-i18n="dg2">I found that leak in my own thesis, then rebuilt the project as a tested package that keeps each lesion on one side. GAN images are used for training only.</p>
+            <ul class="tech"><li>Python</li><li>PyTorch</li><li>scikit-learn</li></ul>
+            <p class="case-links"><a class="link" href="https://github.com/yigitcangirgin/dermagan-ham10000" target="_blank" rel="noopener"><span data-i18n="viewCode">View the code</span><span class="visually-hidden"> (DermaGAN)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+            <p class="exhibit-note" data-i18n="dgNote">A research project, not a medical device.</p>
+          </div>
           <div class="exhibit split" id="split">
             <div class="exhibit-bar">
               <div class="seg" role="group" aria-label="Split method" data-i18n-attr="aria-label:spSeg">
@@ -220,15 +229,6 @@ WHERE ProductId = @id</code></pre>
             </div>
             <p class="exhibit-status split-status" role="status"></p>
             <p class="exhibit-note" data-i18n="spNote">Each letter is one lesion, photographed three times.</p>
-          </div>
-          <div class="case-copy">
-            <h3 id="p-derma">DermaGAN</h3>
-            <p class="case-sub" data-i18n="dgSub">Skin lesion classification, my B.Sc. thesis (2024), rebuilt in 2026</p>
-            <p data-i18n="dg1">The dataset has several photos of the same lesion. Split by photo, near-identical images land in both training and test, and the scores look better than they are.</p>
-            <p data-i18n="dg2">I found that leak in my own thesis, then rebuilt the project as a tested package that keeps each lesion on one side. GAN images are used for training only.</p>
-            <ul class="tech"><li>Python</li><li>PyTorch</li><li>scikit-learn</li></ul>
-            <p class="case-links"><a class="link" href="https://github.com/yigitcangirgin/dermagan-ham10000" target="_blank" rel="noopener"><span data-i18n="viewCode">View the code</span><span class="visually-hidden"> (DermaGAN)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></p>
-            <p class="exhibit-note" data-i18n="dgNote">A research project, not a medical device.</p>
           </div>
         </article>
         </div>
