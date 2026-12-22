@@ -5,36 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found | Yiğit Can Girgin</title>
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#f3f5f8" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e1726" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;500&family=Schibsted+Grotesk:ital,wght@0,400..800;1,400&display=swap">
   <link rel="stylesheet" href="/assets/css/style.css">
   <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('theme');
-        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
-      } catch (e) {}
-    })();
+    try {
+      var t = localStorage.getItem('theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
   </script>
 </head>
 <body>
   <main class="wrap notfound">
-    <div class="exchange" style="position:static;width:auto;max-width:360px">
-      <p class="ex-line ex-req"><span class="ex-method">GET</span> <span id="path">/this-page</span></p>
-      <p class="ex-line ex-status"><span class="ex-code">404</span> Not Found</p>
-    </div>
+    <code>404 Not Found</code>
     <h1>This page doesn’t exist.</h1>
     <p>The link may be old or mistyped. <span lang="tr">Aradığınız sayfa bulunamadı.</span></p>
-    <div class="cta-row">
-      <a class="btn btn-primary" href="/">Go to the homepage</a>
-    </div>
+    <a class="btn btn-primary" href="/">Go to the homepage</a>
   </main>
-  <script>
-    try { document.getElementById('path').textContent = location.pathname; } catch (e) {}
-  </script>
 </body>
 </html>
