@@ -1,4 +1,4 @@
-/* Language, theme, menu and navigation state. No dependencies. */
+/* Language, menu and navigation state. No dependencies. */
 (function () {
   'use strict';
 
@@ -19,7 +19,7 @@
   var metaDesc = document.querySelector('meta[name="description"]');
   var EN = {
     docTitle: document.title, docDesc: metaDesc.content,
-    menuClose: 'Close menu', themeDark: 'Switch to dark theme', themeLight: 'Switch to light theme',
+    menuClose: 'Close menu', play: 'Play animation',
     raceRunning: 'Requests are queueing on the row lock…',
     raceDoneGuard: '5 requests succeeded and 15 were refused. Stock is 0.',
     raceDoneNaive: 'All 20 requests succeeded. Stock is −15: fifteen units sold that never existed.',
@@ -49,25 +49,9 @@
     document.title = t('docTitle');
     metaDesc.content = t('docDesc');
     $$('.lang-btn').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
-    syncTheme();
     syncMenu();
     document.dispatchEvent(new Event('langchange'));
   }
-
-  /* Theme */
-  var themeBtn = document.querySelector('.theme-toggle');
-  var darkMq = window.matchMedia('(prefers-color-scheme: dark)');
-  function isDark() { return root.dataset.theme ? root.dataset.theme === 'dark' : darkMq.matches; }
-  function syncTheme() {
-    root.classList.toggle('is-dark', isDark());
-    themeBtn.setAttribute('aria-label', t(isDark() ? 'themeLight' : 'themeDark'));
-  }
-  themeBtn.addEventListener('click', function () {
-    root.dataset.theme = isDark() ? 'light' : 'dark';
-    store('theme', root.dataset.theme);
-    syncTheme();
-  });
-  darkMq.addEventListener('change', syncTheme);
 
   /* Mobile menu */
   var menuBtn = document.querySelector('.menu-toggle');

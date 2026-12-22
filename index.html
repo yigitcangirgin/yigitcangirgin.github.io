@@ -7,9 +7,8 @@
   <meta name="description" content="Yiğit Can Girgin is a backend developer in Türkiye building tested REST APIs with FastAPI, ASP.NET Core, PostgreSQL and SQL Server. Open to remote work and relocation.">
   <meta name="author" content="Yiğit Can Girgin">
   <link rel="canonical" href="https://yigitcangirgin.github.io/">
-  <meta name="theme-color" content="#f3f5f2" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0c1512" media="(prefers-color-scheme: dark)">
-  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#080b12">
+  <meta name="color-scheme" content="dark">
 
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Yiğit Can Girgin">
@@ -25,17 +24,9 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
-  <script>
-    (function (d) {
-      d.classList.add('js');
-      try {
-        var t = localStorage.getItem('theme');
-        if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
-      } catch (e) {}
-    })(document.documentElement);
-  </script>
+  <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -57,6 +48,7 @@
   </script>
   <script src="assets/js/i18n-tr.js" defer></script>
   <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/stream.js" defer></script>
   <script src="assets/js/exhibits.js" defer></script>
 </head>
 <body>
@@ -66,8 +58,8 @@
     <symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
     <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M6 13l6 6 6-6"/></symbol>
     <symbol id="i-replay" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 12a8 8 0 1 0 2.6-5.9M4 4v4.5h4.5"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M9 6v12M15 6v12"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 8h16M4 16h16"/></symbol>
   </svg>
 
@@ -90,10 +82,6 @@
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="true" lang="en">EN</button>
           <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false" lang="tr">TR</button>
         </div>
-        <button type="button" class="icon-btn theme-toggle" aria-label="Switch to dark theme">
-          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
-          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
-        </button>
         <button type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-i18n-attr="aria-label:menuLabel">
           <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
         </button>
@@ -102,21 +90,35 @@
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero wrap" id="top" aria-labelledby="hero-name">
-      <div class="hero-copy">
-        <h1 id="hero-name" class="hero-name"><span class="line"><span>Yiğit Can</span></span> <span class="line"><span>Girgin</span></span></h1>
-        <p class="hero-role enter" data-i18n="role">Backend developer, Python and C#</p>
-        <p class="hero-pitch enter" data-i18n="pitch">I build REST APIs with FastAPI and ASP.NET Core that stay correct when things go wrong: parallel requests, failed jobs, repeated calls. Scroll down and try to break one.</p>
-        <div class="cta-row enter">
-          <a class="btn btn-primary" href="#work"><span data-i18n="ctaWork">See my work</span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
-          <a class="btn" href="https://www.linkedin.com/in/yigitcangirgin/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
-          <a class="btn" href="https://github.com/yigitcangirgin" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
-        </div>
-        <p class="hero-meta enter" data-i18n="heroMeta">Open to backend roles, remote or with relocation. Based in Manisa, Türkiye (GMT+3).</p>
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="glow glow-blue" aria-hidden="true"></div>
+      <div class="glow glow-green" aria-hidden="true"></div>
+      <div class="stream" aria-hidden="true">
+        <svg width="100%" height="100%" focusable="false"><linearGradient id="fade" gradientUnits="userSpaceOnUse" y1="0" y2="0"><stop stop-color="#6e8cff" stop-opacity="0"/><stop offset=".35" stop-color="#6e8cff" stop-opacity=".34"/><stop offset="1" stop-color="#82a0ff" stop-opacity=".6"/></linearGradient><path fill="none" stroke="url(#fade)" stroke-width="1.2"/></svg>
       </div>
-      <figure class="portrait">
-        <img src="assets/img/portrait.webp" width="600" height="760" alt="Portrait of Yiğit Can Girgin in a dark shirt" data-i18n-attr="alt:portraitAlt" fetchpriority="high">
-      </figure>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="pill enter"><span data-i18n="open">Open to backend roles</span></p>
+          <h1 id="hero-name" class="hero-name"><span>Yiğit</span> <span>Can</span> <span>Girgin</span></h1>
+          <p class="hero-role enter" data-i18n="role">I build APIs in Python and C# that stay correct when requests arrive all at once.</p>
+          <div class="cta-row enter">
+            <a class="btn btn-primary" href="#work"><span data-i18n="ctaWork">See my work</span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+            <a class="btn" href="https://www.linkedin.com/in/yigitcangirgin/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+            <a class="btn" href="https://github.com/yigitcangirgin" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+          </div>
+          <p class="hero-meta enter" data-i18n="heroMeta">Remote or with relocation. Based in Manisa, Türkiye (GMT+3).</p>
+        </div>
+        <img class="portrait" src="assets/img/portrait.webp" width="600" height="760" alt="Portrait of Yiğit Can Girgin in a dark shirt" data-i18n-attr="alt:portraitAlt" fetchpriority="high">
+      </div>
+      <div class="wrap strip-wrap">
+        <ul class="strip">
+          <li><a href="#stokfatura"><b>StokFatura</b><span data-i18n="st1">20 parallel requests, 5 units, none oversold</span></a></li>
+          <li><a href="#ilanuyum"><b>İlanUyum</b><span data-i18n="st2">Live demo, 360 automated tests</span></a></li>
+          <li><a href="#kargotakip"><b>KargoTakip</b><span data-i18n="st3">Cargo tracking as a state machine</span></a></li>
+          <li><a href="#dermagan"><b>DermaGAN</b><span data-i18n="st4">My PyTorch thesis, leak found and fixed</span></a></li>
+        </ul>
+        <button type="button" class="icon-btn stream-toggle" aria-label="Pause animation" data-i18n-attr="aria-label:pause"><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg></button>
+      </div>
     </section>
 
     <section class="section" id="work" aria-labelledby="work-title">
@@ -126,19 +128,14 @@
           <p data-i18n="workLede">Four projects, each with one hard problem and the way I solved it. The code is public.</p>
         </div>
 
-        <!-- StokFatura -->
-        <article class="case" aria-labelledby="p-stok">
-          <div class="case-copy case-copy-wide">
-            <div>
-              <h3 id="p-stok">StokFatura</h3>
-              <p class="case-sub" data-i18n="sfSub">Purchasing, stock and invoicing API for small businesses</p>
-              <p class="case-tech">C#, ASP.NET Core, EF Core, SQL Server</p>
-            </div>
-            <div>
-              <p data-i18n="sf1">Twenty requests arrive at the same moment for a product with five units left. Exactly five may succeed, and the balance can never drop below zero.</p>
-              <p data-i18n="sf2">One conditional UPDATE does the check and the write together, and a CHECK constraint backs it up. 138 xUnit tests run against a real SQL Server in CI.</p>
-              <p class="case-links"><a class="link" href="https://github.com/yigitcangirgin/stokfatura" target="_blank" rel="noopener"><span data-i18n="viewCode">View the code</span><span class="visually-hidden"> (StokFatura)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></p>
-            </div>
+        <article class="case case-stok" id="stokfatura" aria-labelledby="p-stok">
+          <div class="case-copy">
+            <h3 id="p-stok">StokFatura</h3>
+            <p class="case-sub" data-i18n="sfSub">Purchasing, stock and invoicing API for small businesses</p>
+            <p data-i18n="sf1">Twenty requests arrive at the same moment for a product with five units left. Exactly five may succeed, and the balance can never drop below zero.</p>
+            <p data-i18n="sf2">One conditional UPDATE does the check and the write together, and a CHECK constraint backs it up. 138 xUnit tests run against a real SQL Server in CI.</p>
+            <ul class="tech"><li>C#</li><li>ASP.NET Core</li><li>EF Core</li><li>SQL Server</li></ul>
+            <p class="case-links"><a class="link" href="https://github.com/yigitcangirgin/stokfatura" target="_blank" rel="noopener"><span data-i18n="viewCode">View the code</span><span class="visually-hidden"> (StokFatura)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></p>
           </div>
           <div class="exhibit race" id="race">
             <div class="exhibit-bar">
@@ -164,41 +161,32 @@ WHERE ProductId = @id</code></pre>
           </div>
         </article>
 
-        <!-- İlanUyum -->
-        <article class="case case-split" aria-labelledby="p-ilan">
+        <article class="case case-ilan" id="ilanuyum" aria-labelledby="p-ilan">
           <div class="case-copy">
             <h3 id="p-ilan">İlanUyum</h3>
             <p class="case-sub" data-i18n="iuSub">Job application tracker that ranks postings against your CV</p>
-            <p class="case-tech">Python, FastAPI, PostgreSQL, Celery, RabbitMQ, Redis</p>
             <p data-i18n="iu1">A match analysis calls a language model, which takes seconds and sometimes fails. The API answers 202 right away and a Celery worker does the slow part, with retries and backoff.</p>
             <p data-i18n="iu2">Another user’s record returns 404, not 403, so its existence is never revealed. 360 pytest tests run on every push.</p>
+            <ul class="tech"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Celery</li><li>RabbitMQ</li><li>Redis</li></ul>
             <p class="case-links">
-              <a class="btn btn-primary btn-small" href="https://ilanuyum.onrender.com/" target="_blank" rel="noopener"><span data-i18n="iuDemo">Open the live demo</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+              <a class="btn btn-primary" href="https://ilanuyum.onrender.com/" target="_blank" rel="noopener"><span data-i18n="iuDemo">Open the live demo</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
               <a class="link" href="https://github.com/yigitcangirgin/ilanuyum" target="_blank" rel="noopener"><span data-i18n="viewCode">View the code</span><span class="visually-hidden"> (İlanUyum)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
             </p>
             <p class="exhibit-note" data-i18n="iuNote">The demo is on a free server, so the first load can take about a minute.</p>
           </div>
-          <div class="case-visual">
+          <div class="window">
             <img class="shot" src="assets/img/ilanuyum-matches.webp" width="1520" height="970" loading="lazy" decoding="async" alt="İlanUyum’s Best matches screen: job postings scored against a sample CV, 86, 40 and 33 out of 100, with each requirement linked to the matching CV sentence" data-i18n-attr="alt:iuAlt">
+          </div>
             <ol class="flow" aria-label="What happens when an analysis is requested" data-i18n-attr="aria-label:flowLabel">
               <li><b>FastAPI</b><span data-i18n="fl1">answers 202</span></li>
               <li><b>RabbitMQ</b><span data-i18n="fl2">holds the job</span></li>
               <li><b>Celery</b><span data-i18n="fl3">calls the model</span></li>
               <li><b>PostgreSQL</b><span data-i18n="fl4">stores the result</span></li>
             </ol>
-          </div>
         </article>
 
-        <!-- KargoTakip -->
-        <article class="case case-split case-flip" aria-labelledby="p-kargo">
-          <div class="case-copy">
-            <h3 id="p-kargo">KargoTakip</h3>
-            <p class="case-sub" data-i18n="ktSub">Cargo tracking API with a public tracking page</p>
-            <p class="case-tech">Python, FastAPI, PostgreSQL, Docker Compose</p>
-            <p data-i18n="kt1">A delivered parcel cannot go back on the road. Shipment status is a state machine: invalid moves are refused with 409, and every valid one is written with its history row in the same transaction.</p>
-            <p data-i18n="kt2">It is a rewrite of the app I built during my 2022 internship.</p>
-            <p class="case-links"><a class="link" href="https://github.com/yigitcangirgin/kargo-takip-lite" target="_blank" rel="noopener"><span data-i18n="viewCode">View the code</span><span class="visually-hidden"> (KargoTakip)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></p>
-          </div>
+        <div class="pair">
+        <article class="case case-kargo" id="kargotakip" aria-labelledby="p-kargo">
           <div class="exhibit machine" id="machine">
             <div class="exhibit-bar">
               <p class="exhibit-title" data-i18n="smTitle">Choose the next status</p>
@@ -208,19 +196,17 @@ WHERE ProductId = @id</code></pre>
             <p class="exhibit-status machine-status" role="status"></p>
             <ol class="machine-log" aria-label="Shipment history" data-i18n-attr="aria-label:smLog"></ol>
           </div>
+          <div class="case-copy">
+            <h3 id="p-kargo">KargoTakip</h3>
+            <p class="case-sub" data-i18n="ktSub">Cargo tracking API with a public tracking page</p>
+            <p data-i18n="kt1">A delivered parcel cannot go back on the road. Shipment status is a state machine: invalid moves are refused with 409, and every valid one is written with its history row in the same transaction.</p>
+            <p data-i18n="kt2">It is a rewrite of the app I built during my 2022 internship.</p>
+            <ul class="tech"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Docker Compose</li></ul>
+            <p class="case-links"><a class="link" href="https://github.com/yigitcangirgin/kargo-takip-lite" target="_blank" rel="noopener"><span data-i18n="viewCode">View the code</span><span class="visually-hidden"> (KargoTakip)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+          </div>
         </article>
 
-        <!-- DermaGAN -->
-        <article class="case case-split" aria-labelledby="p-derma">
-          <div class="case-copy">
-            <h3 id="p-derma">DermaGAN</h3>
-            <p class="case-sub" data-i18n="dgSub">Skin lesion classification, my B.Sc. thesis (2024), rebuilt in 2026</p>
-            <p class="case-tech">Python, PyTorch, scikit-learn</p>
-            <p data-i18n="dg1">The dataset has several photos of the same lesion. Split by photo, near-identical images land in both training and test, and the scores look better than they are.</p>
-            <p data-i18n="dg2">I found that leak in my own thesis, then rebuilt the project as a tested package that keeps each lesion on one side. GAN images are used for training only.</p>
-            <p class="case-links"><a class="link" href="https://github.com/yigitcangirgin/dermagan-ham10000" target="_blank" rel="noopener"><span data-i18n="viewCode">View the code</span><span class="visually-hidden"> (DermaGAN)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></p>
-            <p class="exhibit-note" data-i18n="dgNote">A research project, not a medical device.</p>
-          </div>
+        <article class="case case-derma" id="dermagan" aria-labelledby="p-derma">
           <div class="exhibit split" id="split">
             <div class="exhibit-bar">
               <div class="seg" role="group" aria-label="Split method" data-i18n-attr="aria-label:spSeg">
@@ -235,7 +221,17 @@ WHERE ProductId = @id</code></pre>
             <p class="exhibit-status split-status" role="status"></p>
             <p class="exhibit-note" data-i18n="spNote">Each letter is one lesion, photographed three times.</p>
           </div>
+          <div class="case-copy">
+            <h3 id="p-derma">DermaGAN</h3>
+            <p class="case-sub" data-i18n="dgSub">Skin lesion classification, my B.Sc. thesis (2024), rebuilt in 2026</p>
+            <p data-i18n="dg1">The dataset has several photos of the same lesion. Split by photo, near-identical images land in both training and test, and the scores look better than they are.</p>
+            <p data-i18n="dg2">I found that leak in my own thesis, then rebuilt the project as a tested package that keeps each lesion on one side. GAN images are used for training only.</p>
+            <ul class="tech"><li>Python</li><li>PyTorch</li><li>scikit-learn</li></ul>
+            <p class="case-links"><a class="link" href="https://github.com/yigitcangirgin/dermagan-ham10000" target="_blank" rel="noopener"><span data-i18n="viewCode">View the code</span><span class="visually-hidden"> (DermaGAN)</span><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></p>
+            <p class="exhibit-note" data-i18n="dgNote">A research project, not a medical device.</p>
+          </div>
         </article>
+        </div>
 
         <h3 class="more-title" data-i18n="moreTitle">Also built</h3>
         <div class="more">
@@ -299,15 +295,15 @@ WHERE ProductId = @id</code></pre>
     </section>
 
     <section class="section" id="skills" aria-labelledby="skills-title">
-      <div class="wrap side">
+      <div class="wrap">
         <h2 id="skills-title" data-i18n="skillsTitle">Skills</h2>
-        <dl class="skills">
-          <div><dt data-i18n="sk1t">APIs</dt><dd>Python, FastAPI, Django, Pydantic, C#, ASP.NET Core, JWT</dd></div>
-          <div><dt data-i18n="sk2t">Data</dt><dd data-i18n="sk2">PostgreSQL, SQL Server, Redis, SQLAlchemy, EF Core, migrations, transactions</dd></div>
-          <div><dt data-i18n="sk3t">Testing</dt><dd data-i18n="sk3">pytest, xUnit, integration tests on real databases</dd></div>
-          <div><dt data-i18n="sk4t">Delivery</dt><dd>Docker, GitHub Actions, Celery, RabbitMQ, Render, Linux, Git</dd></div>
-          <div><dt data-i18n="sk5t">Machine learning</dt><dd>PyTorch, scikit-learn, OpenCV</dd></div>
-        </dl>
+        <div class="skills">
+          <div><h3 data-i18n="sk1t">APIs</h3><ul><li>Python</li><li>FastAPI</li><li>Django</li><li>Pydantic</li><li>C#</li><li>ASP.NET Core</li><li>JWT</li></ul></div>
+          <div><h3 data-i18n="sk2t">Data</h3><ul><li>PostgreSQL</li><li>SQL Server</li><li>Redis</li><li>SQLAlchemy</li><li>EF Core</li><li data-i18n="sk2a">Migrations</li><li data-i18n="sk2b">Transactions</li></ul></div>
+          <div><h3 data-i18n="sk3t">Testing</h3><ul><li>pytest</li><li>xUnit</li><li data-i18n="sk3">Integration tests on real databases</li></ul></div>
+          <div><h3 data-i18n="sk4t">Delivery</h3><ul><li>Docker</li><li>GitHub Actions</li><li>Celery</li><li>RabbitMQ</li><li>Render</li><li>Linux</li><li>Git</li></ul></div>
+          <div><h3 data-i18n="sk5t">Machine learning</h3><ul><li>PyTorch</li><li>scikit-learn</li><li>OpenCV</li></ul></div>
+        </div>
       </div>
     </section>
 
@@ -323,6 +319,8 @@ WHERE ProductId = @id</code></pre>
     </section>
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="glow glow-blue" aria-hidden="true"></div>
+      <div class="glow glow-green" aria-hidden="true"></div>
       <div class="wrap">
         <h2 id="contact-title" data-i18n="contactTitle">Hiring a backend developer?</h2>
         <p data-i18n="contactLede">Send me a message on LinkedIn. For freelance projects, I’m also on Upwork.</p>

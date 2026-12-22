@@ -161,7 +161,8 @@
     }
     Object.keys(NEXT).forEach(function (s) {
       var b = document.createElement('button');
-      b.type = 'button'; b.textContent = s; b.className = 'state';
+      b.type = 'button'; b.className = 'state';
+      b.innerHTML = s.replace(/_/g, '_<wbr>'); /* long names break at the underscore */
       b.addEventListener('click', function () { pick(s); });
       grid.appendChild(b);
       buttons[s] = b;

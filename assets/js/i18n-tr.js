@@ -4,12 +4,14 @@ window.I18N_TR = {
   docDesc: 'Yiğit Can Girgin; FastAPI, ASP.NET Core, PostgreSQL ve SQL Server ile test edilmiş REST API’ler geliştiren bir backend geliştirici. Uzaktan çalışmaya ve taşınmaya açık.',
   skip: 'İçeriğe geç',
   navLabel: 'Ana menü', navWork: 'Projeler', navExperience: 'Deneyim', navSkills: 'Yetenekler', navAbout: 'Hakkımda', navContact: 'İletişim',
-  langLabel: 'Dil', menuLabel: 'Menüyü aç', menuClose: 'Menüyü kapat', themeDark: 'Koyu temaya geç', themeLight: 'Açık temaya geç',
+  langLabel: 'Dil', menuLabel: 'Menüyü aç', menuClose: 'Menüyü kapat',
 
-  role: 'Backend geliştirici, Python ve C#',
-  pitch: 'FastAPI ve ASP.NET Core ile, işler ters gittiğinde de doğru çalışan REST API’ler geliştiriyorum: paralel istekler, yarıda kalan işler, tekrarlanan çağrılar. Aşağı inin ve birini bozmayı deneyin.',
+  open: 'Backend pozisyonlarına açığım',
+  role: 'Python ve C# ile, istekler aynı anda gelse bile doğru çalışan API’ler geliştiriyorum.',
+  pause: 'Animasyonu durdur', play: 'Animasyonu oynat',
+  st1: '20 paralel istek, 5 ürün, fazladan satış yok', st2: 'Canlı demo, 360 otomatik test', st3: 'Durum makinesiyle kargo takibi', st4: 'PyTorch tezim: sızıntıyı buldum, düzelttim',
   ctaWork: 'Projelerimi gör',
-  heroMeta: 'Backend pozisyonlarına açığım: uzaktan ya da taşınarak. Manisa’da yaşıyorum (GMT+3).',
+  heroMeta: 'Uzaktan ya da taşınarak çalışabilirim. Manisa’da yaşıyorum (GMT+3).',
   portraitAlt: 'Koyu renk gömlekli Yiğit Can Girgin’in portresi',
 
   workTitle: 'Öne çıkan projeler',
@@ -64,8 +66,8 @@ window.I18N_TR = {
   e5t: 'Yazılım Mühendisliği (lisans), Bandırma Onyedi Eylül Üniversitesi', e5: 'Tez: “Dermatological Image Synthesis via GANs”, danışman Dr. Buket Toptaş.',
 
   skillsTitle: 'Yetenekler', sk1t: 'API', sk2t: 'Veri', sk3t: 'Test', sk4t: 'Yayına alma', sk5t: 'Makine öğrenmesi',
-  sk2: 'PostgreSQL, SQL Server, Redis, SQLAlchemy, EF Core, migration, transaction yönetimi',
-  sk3: 'pytest, xUnit, gerçek veritabanında entegrasyon testleri',
+  sk2a: 'Migration', sk2b: 'Transaction yönetimi',
+  sk3: 'Gerçek veritabanında entegrasyon testleri',
 
   aboutTitle: 'Hakkımda',
   about1: 'En çok keyif aldığım şey, bir ürünün kimsenin görmediği kısmı: iyi tasarlanmış bir API, sağlam bir şema ve hatayı kullanıcıdan önce yakalayan testler.',
